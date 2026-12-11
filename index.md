@@ -1,3 +1,6 @@
+[home](index.html) | [about](about.html) | [resume](resume.html) |
+[kilauea](kilauea.html) | [shrimpfarm_organic_dv.md](shrimpfarm_organic_dv.md.html) |
+[lake district national park](lake district national park.html) | [newyork_covid19.md](newyork_covid19.md.html)
 # Dean Vallejo
 
 I am an EMS Coordinator with the Riverside County Fire Department, developing my Geographic Information Systems (GIS) skills to apply spatial analysis and mapping to public safety, emergency management, and environmental planning.
