@@ -6,7 +6,7 @@ I am an EMS Coordinator with the Riverside County Fire Department, developing my
 
 ## Projects
 
-### [Kilauea Displacement](project-kilauea.html)
+### [kilaunea volcanic eruption_DV.md](kilaunea volcanic eruption_DV.md)
 Landsat 8 satellite imagery revealed the extent of the 2018 Kilauea eruption, with short-wave infrared imagery identifying active lava flows through smoke and cloud cover.
 
 ### [newyork_covid19.md](project-newyork_covid19.md.html)
