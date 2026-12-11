@@ -1,3 +1,4 @@
+<img width="1650" height="1275" alt="ShrimpFarm_Organic Shrimp" src="https://github.com/user-attachments/assets/7dd02bd0-5a0c-487d-819d-abddb825a120" />
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
 
 [Shrimp Farm](shrimpfarm.html) | [Fells](fells.html) |
