@@ -1,8 +1,6 @@
-[Home](index.html) | [About](about.html) | [Resume](resume.html) |
-
-[Kilauea](kilauea.html) | [Fells](fells.html) |
-
-[Habitat](habitat.html) | [Wildfire](wildfire.html)
+[home](index.html) | [about](about.html) | [resume](resume.html) |
+[kilauea](kilauea.html) | [shrimpfarm_organic_dv.md](shrimpfarm_organic_dv.md.html) |
+[lake district national park](lake district national park.html) | [newyork_covid19.md](newyork_covid19.md.html)
 
 ---
 
