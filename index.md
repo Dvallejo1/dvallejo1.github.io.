@@ -1,5 +1,5 @@
 [home](index.html) | [about](about.html) | [resume](resume.html) |
-[kilauea](kilauea.html) | [shrimpfarm_organic_dv.md](shrimpfarm_organic_dv.md.html) |
+[kilaunea volcanic eruption](kilaunea volcanic eruption.html) | [shrimpfarm](shrimpfarm.html) |
 [lake district national park](lake district national park.html) | [newyork_covid19.md](newyork_covid19.md.html)
 # Dean Vallejo
 
