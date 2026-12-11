@@ -1,6 +1,6 @@
 [home](index.html) | [about](about.html) | [resume](resume.html) |
-[kilauea](kilauea.html) | [shrimpfarm_organic_dv.md](shrimpfarm_organic_dv.md.html) |
-[lake district national park](lake district national park.html) | [newyork_covid19.md](newyork_covid19.md.html)
+[kilaunea eruption](kilauneaeruption.html) | [shrimpfarm](shrimpfarm.html) |
+[lakedistrict](lakedistrict.html) | [newyorkcovid19.md](newyorkcovid19.html)
 # Kilauea 2018 Eruption: Seeing Through Smoke with Landsat Imagery
 
 **Tools:** ArcGIS Online Map Viewer, ArcGIS StoryMaps
