@@ -1,6 +1,6 @@
 [home](index.html) | [about](about.html) | [resume](resume.html) |
-[kilaunea eruption](kilauneaeruption.html) | [shrimpfarm](shrimpfarm.html) |
-[lakedistrict](lakedistrict.html) | [newyorkcovid19.md](newyorkcovid19.html)
+[kilauneaeruption](kilauneaeruption.html) | [shrimpfarm](shrimpfarm.html) |
+[lakedistrict](lakedistrict.html) | [newyorkcovid19](newyorkcovid19.html)
 # Kilauea 2018 Eruption: Seeing Through Smoke with Landsat Imagery
 
 **Tools:** ArcGIS Online Map Viewer, ArcGIS StoryMaps
