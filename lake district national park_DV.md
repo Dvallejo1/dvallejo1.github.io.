@@ -1,3 +1,7 @@
+[home](index.html) | [about](about.html) | [resume](resume.html) |
+[kilauea](kilauea.html) | [ozone](ozone.html) |
+[lake district national park](lake district national park.html) | [wildfire](wildfire.html)
+---
 # Lake District Fells: Height and Prominence of England's Peaks
 
 **Tools:** ArcGIS Online Map Viewer, ArcGIS StoryMaps, Arcade
