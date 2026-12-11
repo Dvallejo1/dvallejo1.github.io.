@@ -12,7 +12,7 @@
 
 **Completed:** [September 2026]
 
-![Final suitability map showing the five proposed sustainable shrimp farm locations in the Gulf of Nicoya, Costa Rica](<img width="1650" height="1275" alt="ShrimpFarm_Organic Shrimp" src="https://github.com/user-attachments/assets/7dd02bd0-5a0c-487d-819d-abddb825a120" />)
+![Final suitability map showing the five proposed sustainable shrimp farm locations in the Gulf of Nicoya, Costa Rica] (<img width="1650" height="1275" alt="ShrimpFarm_Organic Shrimp" src="https://github.com/user-attachments/assets/7dd02bd0-5a0c-487d-819d-abddb825a120" />)
 
 *Final suitability map identifying five potential locations for sustainable shrimp farms in the Gulf of Nicoya, Costa Rica.*
 
