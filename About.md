@@ -11,4 +11,4 @@ I am interested in pursuing opportunities that combine GIS, emergency management
 
 **Contact Information**
 
-- **Professional Email:** [Dean.Vallejo@fire.ca.gov]
+- **Professional Email:** Dean.Vallejo@fire.ca.gov
