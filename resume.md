@@ -1,3 +1,7 @@
+[home](index.html) | [about](about.html) | [resume](resume.html) |
+[kilauneaeruption](kilauneaeruption.html) | [shrimpfarm](shrimpfarm.html) |
+[lakedistrict](lakedistrict.html) | [newyorkcovid19](newyorkcovid19.html)
+
 Dean Michael Vallejo
 
 Riverside, California | 909-528-3034 | dean.vallejo1@gmail.com |
