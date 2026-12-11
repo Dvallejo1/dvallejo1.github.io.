@@ -1,9 +1,10 @@
 # Lake District Fells: Height and Prominence of England's Peaks
 
 **Tools:** ArcGIS Online Map Viewer, ArcGIS StoryMaps, Arcade
-**Completed:** [Month Year]
+**Completed:** [Ocotober 2026]
 
-![Web map of Lake District fells shown as green triangles sized by height and shaded by prominence over a hillshade basemap](C:\Users\2475596\Downloads\lake district national park_DV.md.png)
+![Web map of Lake District fells shown as green triangles sized by height and shaded by prominence over a hillshade basemap<img width="1650" height="1275" alt="lake district national park_DV md (1)" src="https://github.com/user-attachments/assets/e223449b-5347-474b-9099-8066dc357457" />
+]
 
 *Interactive version, live as of [October 2026]: [[public StoryMap link](https://arcg.is/4DzjK4)]*
 
