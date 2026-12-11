@@ -3,7 +3,7 @@
 **Tools:** ArcGIS Online Map Viewer, ArcGIS StoryMaps, Arcade
 **Completed:** [Month Year]
 
-![Web map of Lake District fells shown as green triangles sized by height and shaded by prominence over a hillshade basemap](images/lake_district_fells.png)
+![Web map of Lake District fells shown as green triangles sized by height and shaded by prominence over a hillshade basemap](C:\Users\2475596\Downloads\lake district national park_DV.md.png)
 
 *Interactive version, live as of [October 2026]: [[public StoryMap link](https://arcg.is/4DzjK4)]*
 
