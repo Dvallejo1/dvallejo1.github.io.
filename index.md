@@ -1,8 +1,10 @@
-[Home](index.html) | [About](about.html) | [Resume](resume.html) |
-([Kilauea Eruption](kilauneaeruption.html) |
-[Shrimp Farm](shrimpfarm_organic_dv.html) |
-[Lake District](lake%20district%20national%20park_DV.html) |
-[New York COVID-19](newyork_covid19.html)
+[Home](index.html) | [About](aboutme.html) | [Resume](resume.html) |
+[Kilauea](kilaunea.html) |
+[Shrimp](shrimp.html) |
+[LakeDistrict](lakedistrict.html) |
+[NewYork COVID-19](newyork_covid19.html)
+
+---
 
 ---
 ---
