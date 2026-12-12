@@ -3,9 +3,8 @@
 [Shrimp](shrimp.html) |
 [LakeDistrict](lakedistrict.html) |
 [NewYork COVID-19](newyork_covid19.html)
+---
 
----
----
 # Lake District Fells: Height and Prominence of England's Peaks
 
 **Tools:** ArcGIS Online Map Viewer, ArcGIS StoryMaps, Arcade
