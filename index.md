@@ -1,7 +1,10 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
-[Kilauea Eruption](kilauneaeruption.html) | [Shrimp Farm](shrimpfarm.html) |
-[Lake District](lakedistrict.html) | [New York COVID-19](newyorkcovid19.html)
+[Kilauea Eruption](kilaunea%20volcanic%20eruption_DV.html) |
+[Shrimp Farm](shrimpfarm_organic_dv.html) |
+[Lake District](lake%20district%20national%20park_DV.html) |
+[New York COVID-19](newyork_covid19.html)
 
+---
 ---
 # Dean Vallejo
 
