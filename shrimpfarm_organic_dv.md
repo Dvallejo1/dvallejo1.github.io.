@@ -5,8 +5,6 @@
 [NewYork COVID-19](newyork_covid19.html)
 ---
 
----
-
 # Site a Sustainable Shrimp Farm: Finding Suitable Locations with GIS
 
 **Tools:** ArcGIS Pro, Reclassify, Raster Calculator, Spatial Analyst
