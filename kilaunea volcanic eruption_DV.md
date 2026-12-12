@@ -1,5 +1,5 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
-[Kilauea Eruption](kilauneaeruption.html) | [Shrimp Farm](shrimpfarm.html) |
+[Kilauea Eruption](kilauneaeruption.md.html) | [Shrimp Farm](shrimpfarm.html) |
 [Lake District](lakedistrict.html) | [New York COVID-19](newyorkcovid19.html)
 
 ---
