@@ -26,10 +26,10 @@ This map illustrates the geographic distribution of ozone concentrations, using 
 The suitability analysis identified potential locations for sustainable shrimp farms in the Gulf of Nicoya, Costa Rica, while excluding environmentally sensitive mangrove forests.
 
 ### [lakedistrict.md](project-lake district national park_DV.md.html)
-[This map illustrates the geographic of the national forest in England, which will show the highest peaks to hike.]
+This map illustrates the geographic of the national forest in England, which will show the highest peaks to hike.
 
 ---
 
-[More about me](about.html) | [Resume](resume.html) |
+[More about me](aboutme.html) | [Resume](resume.html) |
 
-[Email](mailto:your-email@example.com)
+[Email](mailto:dean.vallejo@fire.ca.gov)
