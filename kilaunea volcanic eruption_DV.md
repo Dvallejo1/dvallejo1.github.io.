@@ -4,6 +4,7 @@
 [LakeDistrict](lakedistrict.html) |
 [NewYork COVID-19](newyork_covid19.html)
 ---
+
 # Kilauea 2018 Eruption: Seeing Through Smoke with Landsat Imagery
 
 **Tools:** ArcGIS Online Map Viewer, ArcGIS StoryMaps
