@@ -1,4 +1,4 @@
-[Home](index.html) | [About](aboutme.html) | [Resume](resume.html) |
+[Home](index.html) | [Aboutme](aboutme.html) | [Resume](resume.html) |
 [Kilauea](kilaunea.html) |
 [Shrimp](shrimp.html) |
 [LakeDistrict](lakedistrict.html) |
