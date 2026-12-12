@@ -25,8 +25,8 @@ This map illustrates the geographic distribution of ozone concentrations, using 
 ### [shrimpfarm_organic_dv.md](project-shrimpfarm_organic_dv.md.html)
 The suitability analysis identified potential locations for sustainable shrimp farms in the Gulf of Nicoya, Costa Rica, while excluding environmentally sensitive mangrove forests.
 
-### [lake district national park_DV.md](project-lake district national park_DV.md.html)
-[Add a sentence describing the primary wildfire patterns, risk areas, or findings identified by your map.]
+### [lakedistrict.md](project-lake district national park_DV.md.html)
+[This map illustrates the geographic of the national forest in England, which will show the highest peaks to hike.]
 
 ---
 
