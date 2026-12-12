@@ -1,6 +1,8 @@
-[home](index.html) | [about](about.html) | [resume](resume.html) |
-[kilauneaeruption](kilauneaeruption.html) | [shrimpfarm](shrimpfarm.html) |
-[lakedistrict](lakedistrict.html) | [newyorkcovid19](newyorkcovid19.html)
+[Home](index.html) | [About](about.html) | [Resume](resume.html) |
+[Kilauea Eruption](kilauneaeruption.html) | [Shrimp Farm](shrimpfarm.html) |
+[Lake District](lakedistrict.html) | [New York COVID-19](newyorkcovid19.html)
+
+---
 ---
 # Lake District Fells: Height and Prominence of England's Peaks
 
