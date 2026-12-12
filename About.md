@@ -1,6 +1,9 @@
-[home](index.html) | [about](about.html) | [resume](resume.html) |
-[kilauneaeruption](kilauneaeruption.html) | [shrimpfarm](shrimpfarm.html) |
-[lakedistrict](lakedistrict.html) | [newyorkcovid19](newyorkcovid19.html)
+[Home](index.html) | [Aboutme](aboutme.html) | [Resume](resume.html) |
+[Kilauea](kilaunea.html) |
+[Shrimp](shrimp.html) |
+[LakeDistrict](lakedistrict.html) |
+[NewYork COVID-19](newyork_covid19.html)
+
 ## About Me
 
 **Who I am**
