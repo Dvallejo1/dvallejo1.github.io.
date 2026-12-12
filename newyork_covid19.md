@@ -11,7 +11,7 @@
 
 **Tools:** ArcGIS Pro, Spatial Analysis, Choropleth Mapping
 
-**Completed:** [Month Year]
+**Completed:** October 2026
 
 ![COVID-19 case distribution map showing differences in reported cases across New York City](https://github.com/user-attachments/assets/5f9f5996-f73b-4123-9be9-ca5c8b05f18f)
 
