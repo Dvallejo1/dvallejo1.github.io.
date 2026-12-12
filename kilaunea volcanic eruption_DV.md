@@ -1,6 +1,8 @@
 [Home](index.html) | [About](about.html) | [Resume](resume.html) |
-[kilauneaeruption.md](kilauneaeruption.md.html) | [Shrimp Farm](shrimpfarm.html) |
-[Lake District](lakedistrict.html) | [New York COVID-19](newyorkcovid19.html)
+[kilaunea](kilaunea.html) |
+[shrimp](shrimp.html) |
+[lakedistrict](lakedistrict.html) |
+[newyork_covid-19](newyork_covid19.html)
 
 ---
 # Kilauea 2018 Eruption: Seeing Through Smoke with Landsat Imagery
