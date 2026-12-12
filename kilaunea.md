@@ -8,11 +8,11 @@
 # Kilauea 2018 Eruption: Seeing Through Smoke with Landsat Imagery
 
 **Tools:** ArcGIS Online Map Viewer, ArcGIS StoryMaps
-**Completed:** [Ocotber 2026]
+**Completed:** Ocotber 2026
 
 Short-wave infrared Landsat 8 image from August 2, 2018 showing the Kilauea eruption extent outlined in red, with active lava glowing red beneath smoke and clouds<img width="1650" height="1275" alt="kilauea eruption event 2018_dv md" src="https://github.com/user-attachments/assets/4cd3b92f-7c27-4e09-81e1-9ded0f9726a8" />
 
-*Interactive version, live as of [October 2026]: [public StoryMap link]*
+*Interactive version, live as of October 2026
 
 ## The question
 How can satellite imagery show what happened during the 2018 Kilauea
